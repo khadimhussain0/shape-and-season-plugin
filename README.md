@@ -13,7 +13,7 @@ This repo holds only the connection files. The server runs at `https://mcp.shape
 /plugin install shape-and-season@shape-and-season
 ```
 
-**Cursor**: add to `~/.cursor/mcp.json`
+**Cursor (Grok Build)**: add to `~/.cursor/mcp.json`
 
 ```json
 {
