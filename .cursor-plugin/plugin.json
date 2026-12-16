@@ -1,0 +1,27 @@
+{
+  "name": "shape-and-season",
+  "version": "1.0.0",
+  "description": "Look up 12-season color palettes with hex codes, compare seasons, and get haircut, glasses, and beard guidance for 7 face shapes.",
+  "author": {
+    "name": "Shape & Season",
+    "email": "hello@shapeandseason.com",
+    "url": "https://shapeandseason.com"
+  },
+  "homepage": "https://shapeandseason.com/mcp",
+  "repository": "https://github.com/khadimhussain0/shape-and-season-plugin",
+  "license": "MIT",
+  "keywords": [
+    "color analysis",
+    "seasonal color analysis",
+    "color palette",
+    "12 seasons",
+    "soft autumn",
+    "face shape",
+    "haircuts",
+    "glasses",
+    "beard styles",
+    "style"
+  ],
+  "displayName": "Shape & Season",
+  "logo": "assets/icon.png"
+}

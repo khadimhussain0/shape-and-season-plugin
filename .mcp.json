@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "shape-and-season": {
+      "type": "http",
+      "url": "https://mcp.shapeandseason.com/mcp"
+    }
+  }
+}

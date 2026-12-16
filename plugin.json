@@ -1,0 +1,57 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "shape-and-season",
+  "version": "1.0.0",
+  "description": "Look up 12-season color palettes with hex codes, compare seasons, and get haircut, glasses, and beard guidance for 7 face shapes.",
+  "author": {
+    "name": "Shape & Season",
+    "email": "hello@shapeandseason.com",
+    "url": "https://shapeandseason.com"
+  },
+  "homepage": "https://shapeandseason.com/mcp",
+  "repository": "https://github.com/khadimhussain0/shape-and-season-plugin",
+  "license": "MIT",
+  "keywords": [
+    "color analysis",
+    "seasonal color analysis",
+    "color palette",
+    "12 seasons",
+    "soft autumn",
+    "face shape",
+    "haircuts",
+    "glasses",
+    "beard styles",
+    "style"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Shape & Season",
+        "shortDescription": "Color palettes & face shapes",
+        "longDescription": "Shape & Season looks up seasonal color palettes and face-shape style guides. It is made for people choosing clothing colors, haircuts, glasses or beards, and for stylists who need exact palette values.\n\nWhat it can do:\n- Show any of the 12 season palettes with named swatches and hex codes, neutrals, metals, colors to avoid, and hair and makeup notes.\n- Compare two seasons side by side on temperature, depth and intensity.\n- Find the two closest seasons from a described undertone, depth and intensity.\n- Rank seven face shapes from a person's own measurements, with the same rules the website uses.\n- Give haircut, glasses and beard guidance for each face shape.\n\nEvery answer comes from Shape & Season's own published guides and links to the matching page.\n\nLimits: text and numbers only. It does not accept or analyze photos. The results are style guidance, not medical or cosmetic advice.",
+        "developerName": "Shape & Season",
+        "category": "Other",
+        "capabilities": [
+          "Look up season color palettes",
+          "Find closest color seasons",
+          "Compare two seasons",
+          "Rank face shapes from measurements",
+          "Get haircut, glasses and beard guidance"
+        ],
+        "websiteURL": "https://shapeandseason.com",
+        "supportURL": "https://shapeandseason.com/contact",
+        "privacyPolicyURL": "https://shapeandseason.com/privacy",
+        "termsOfServiceURL": "https://shapeandseason.com/terms",
+        "defaultPrompt": [
+          "What colors suit a Soft Autumn? Give me the main palette and what to avoid.",
+          "Compare True Winter and Deep Winter.",
+          "What haircuts suit an oval face?"
+        ],
+        "brandColor": "#7B2D52",
+        "brandColorDark": "#D98BB0",
+        "composerIcon": "./assets/icon.png",
+        "logo": "./assets/icon.png"
+      }
+    }
+  }
+}

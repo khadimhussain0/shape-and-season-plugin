@@ -1,0 +1,15 @@
+{
+  "name": "shape-and-season",
+  "description": "Look up 12-season color palettes with hex codes, compare seasons, and get haircut, glasses, and beard guidance for 7 face shapes.",
+  "owner": {
+    "name": "Shape & Season",
+    "email": "hello@shapeandseason.com"
+  },
+  "plugins": [
+    {
+      "name": "shape-and-season",
+      "source": "./",
+      "description": "Look up 12-season color palettes with hex codes, compare seasons, and get haircut, glasses, and beard guidance for 7 face shapes."
+    }
+  ]
+}
